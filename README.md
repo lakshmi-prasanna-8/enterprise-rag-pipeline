@@ -1,7 +1,7 @@
 # Enterprise RAG Pipeline
 
 Production-grade Retrieval-Augmented Generation over large enterprise document corpora.
-Built to reflect real-world architecture from operations AI systems supporting 500K+ documents.
+An independent portfolio project demonstrating enterprise RAG architecture.
 
 [![Python](https://img.shields.io/badge/python-3.11-blue)](https://python.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.112-green)](https://fastapi.tiangolo.com)
@@ -51,7 +51,7 @@ Built to reflect real-world architecture from operations AI systems supporting 5
 
 ```bash
 # 1. Clone and install
-git clone https://github.com/YOUR_USERNAME/enterprise-rag-pipeline.git
+git clone https://github.com/lakshmi-prasanna-8/enterprise-rag-pipeline.git
 cd enterprise-rag-pipeline
 pip install -r requirements.txt
 
